@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "productdarse",
+        "uuid": 1783518,
+        "checksum": "5o96wq"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
